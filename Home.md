@@ -39,6 +39,7 @@ window下安装
         23 Jul 11:45:55 - [info] Server now running at http://127.0.0.1:1880/
         23 Jul 11:45:55 - [info] Starting flows
         23 Jul 11:45:55 - [info] Started flows
+
     （5）打开浏览器，输入 http://127.0.0.1:1880/ 即可进入控制器编辑
     
     （6）在浏览器中打开（http://127.0.0.1:1880/）就可以启动Node-Red
