@@ -446,4 +446,4 @@ raspberry上安装
 
         树莓派桌面本地打开浏览器：http://127.0.0.1:1880/或http://localhost:1880.
 
-        远程打开浏览器：http://<ip-address>:1880（其中<ip-address>对应树莓派的ip地址）
+        远程打开浏览器：http://<ip-address>:1880（其中<ip-address>对应树莓派的ip地址，在树莓派上敲击hostname -I命令可查看对应的IP信息）
