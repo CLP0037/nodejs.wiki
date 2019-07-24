@@ -46,9 +46,10 @@ window下安装
 
 raspberry上安装
 
-    （1）执行脚本：
-        bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered)
+    （1）执行脚本：bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered)
+        
         网页内容参见：https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered
+
         #!/bin/bash
         #
         # Copyright 2016,2018 JS Foundation and other contributors, https://js.foundation/
@@ -429,3 +430,20 @@ raspberry上安装
         fi
         if [ -e /tmp/update-nodejs-and-nodered ] && [ -s /tmp/update-nodejs-and-nodered ]; then sudo mv /tmp/update-nodejs-and-nodered /usr/bin/update-nodejs-and-nodered; fi
 
+    （2）启动nodered
+        
+        本地启动和停止：node-red命令启动，Ctrl-C停止
+
+        后台启动和停止（类似supervisor启动效果）：node-red-start命令启动，node-red-stop命令停止；node-red-log查看node-red服务日志
+
+        桌面启动：菜单栏 ——> 编程 ——> Node-RED
+
+        开机自启动设置：
+            （开机自启）sudo systemctl enable nodered.service
+            （停止自启）sudo systemctl disable nodered.service
+
+    （3）在浏览器中编辑Node-Red
+
+        树莓派桌面本地打开浏览器：http://127.0.0.1:1880/或http://localhost:1880.
+
+        远程打开浏览器：http://<ip-address>:1880（其中<ip-address>对应树莓派的ip地址）
