@@ -432,7 +432,7 @@ raspberry上安装
 
     （2）启动nodered
         
-        本地启动和停止：node-red命令启动，Ctrl-C停止
+        本地启动和停止：node-red命令启动，Ctrl-C停止（命令node-red -p 1881可以对node-red端口进行指定）
 
         后台启动和停止（类似supervisor启动效果）：node-red-start命令启动，node-red-stop命令停止；node-red-log查看node-red服务日志
 
